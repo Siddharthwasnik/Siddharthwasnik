@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Siddharth Wasnik
 
-<!--
-**Siddharthwasnik/Siddharthwasnik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a full-stack developer building practical web apps and tools with **TypeScript, JavaScript, and Kotlin**. I enjoy turning ideas into useful products, from web experiences to desktop tooling.
 
-Here are some ideas to get you started:
+## Featured work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Cherry](https://github.com/Siddharthwasnik/cherry)** — A recruitment tracker for Indian government-job aspirants, with eligibility checks, syllabus planning, reminders, and calendar export.
+- **[mybar](https://github.com/Siddharthwasnik/mybar)** — A widget pack for experimenting with desktop workflows, including GlazeWM and Komorebi setups.
+
+## What I work with
+
+`TypeScript` · `JavaScript` · `Kotlin` · Web apps · Developer tools
+
+---
+
+Thanks for stopping by. Explore my repositories to see what I’m building.
