@@ -1,16 +1,16 @@
-# Hi, I'm Siddharth Wasnik
+# Siddharth Wasnik
 
-I’m a full-stack developer building practical web apps and tools with **TypeScript, JavaScript, and Kotlin**. I enjoy turning ideas into useful products, from web experiences to desktop tooling.
+Full-stack developer building practical web apps and developer tools with TypeScript, JavaScript, and Kotlin.
 
-## Featured work
+## Featured projects
 
-- **[Cherry](https://github.com/Siddharthwasnik/cherry)** — A recruitment tracker for Indian government-job aspirants, with eligibility checks, syllabus planning, reminders, and calendar export.
-- **[mybar](https://github.com/Siddharthwasnik/mybar)** — A widget pack for experimenting with desktop workflows, including GlazeWM and Komorebi setups.
+- **[Cherry](https://github.com/Siddharthwasnik/cherry)** — A recruitment tracker for Indian government-job aspirants, featuring eligibility checks, syllabus planning, reminders, and calendar export. [Live demo](https://cherry-seven-blue.vercel.app)
+- **[mybar](https://github.com/Siddharthwasnik/mybar)** — A customizable desktop status bar with calendar and Wi-Fi popups for GlazeWM.
 
-## What I work with
+## Technologies
 
-`TypeScript` · `JavaScript` · `Kotlin` · Web apps · Developer tools
+TypeScript · JavaScript · Kotlin · Web development · Developer tools
 
----
+## Explore
 
-Thanks for stopping by. Explore my repositories to see what I’m building.
+[GitHub repositories](https://github.com/Siddharthwasnik?tab=repositories)
